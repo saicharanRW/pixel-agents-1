@@ -20,6 +20,8 @@
     "@hcengineering/tags": "^0.7.0",
     "@hcengineering/task": "0.7.0",
     "@hcengineering/tracker": "^0.7.0",
+    "@types/pg": "^8.20.0",
+    "pg": "^8.20.0",
     "ws": "^8.16.0"
   },
   "devDependencies": {
